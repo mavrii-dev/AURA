@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+
+      - name: Install dependencies
+        id: deps
+        run: |
+          if uv sync --frozen; then
+            echo "path=uv" >> "$GITHUB_OUTPUT"
+            echo "Dependency install path: uv sync --frozen"
+          else
+            echo "uv sync --frozen failed; falling back to pip install -r requirements.txt"
+            python -m pip install --upgrade pip
+            pip install -r requirements.txt
+            echo "path=pip" >> "$GITHUB_OUTPUT"
+            echo "Dependency install path: pip install -r requirements.txt"
+          fi
+
+      - name: Run offline tests
+        run: |
+          if [ "${{ steps.deps.outputs.path }}" = "uv" ]; then
+            uv run pytest
+          else
+            pytest
+          fi
