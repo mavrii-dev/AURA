@@ -53,6 +53,13 @@ Ask questions, get live answers from the web, and let it act on your computer.
 
 You don't use commands; just say what you want. The agent decides which tools to use, and can chain several in one request ("open firefox and tell me today's top tech story").
 
+## 📸 Screenshots
+
+- ![Chat](docs/screenshots/chat.png)
+- ![Tasks & Notes](docs/screenshots/tasks.png)
+- ![Memory panel](docs/screenshots/memory.png)
+- ![Research with citations](docs/screenshots/research.png)
+
 ---
 
 ## 🚀 Setup
