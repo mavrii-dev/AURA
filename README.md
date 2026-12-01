@@ -68,9 +68,7 @@ You don't use commands; just say what you want. The agent decides which tools to
 git clone https://github.com/mavrii-dev/AURA.git
 cd AURA
 
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt    # or: uv sync
+uv sync                            # creates .venv and installs dependencies
 
 cat > .env <<'EOF'
 GroqAPIKey=your_groq_api_key_here

@@ -31,11 +31,12 @@ jobs:
             echo "path=uv" >> "$GITHUB_OUTPUT"
             echo "Dependency install path: uv sync --frozen"
           else
-            echo "uv sync --frozen failed; falling back to pip install -r requirements.txt"
+            echo "uv sync --frozen failed; falling back to pip from the lockfile"
             python -m pip install --upgrade pip
-            pip install -r requirements.txt
+            uv export --frozen --no-hashes --no-emit-project -o /tmp/requirements.txt
+            pip install -r /tmp/requirements.txt
             echo "path=pip" >> "$GITHUB_OUTPUT"
-            echo "Dependency install path: pip install -r requirements.txt"
+            echo "Dependency install path: pip install (from uv.lock export)"
           fi
 
       - name: Run offline tests
