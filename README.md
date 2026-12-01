@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aliii-codes/Jarvis-AI-v2/stargazers"><img src="https://img.shields.io/github/stars/aliii-codes/Jarvis-AI-v2?style=for-the-badge&logo=github&color=gold" alt="Stars"></a>
-  <a href="https://github.com/aliii-codes/Jarvis-AI-v2/network/members"><img src="https://img.shields.io/github/forks/aliii-codes/Jarvis-AI-v2?style=for-the-badge&logo=github&color=blue" alt="Forks"></a>
-  <a href="https://github.com/aliii-codes/Jarvis-AI-v2/issues"><img src="https://img.shields.io/github/issues/aliii-codes/Jarvis-AI-v2?style=for-the-badge&logo=github" alt="Issues"></a>
-  <a href="https://github.com/aliii-codes/Jarvis-AI-v2/blob/main/LICENSE"><img src="https://img.shields.io/github/license/aliii-codes/Jarvis-AI-v2?style=for-the-badge&logo=opensourceinitiative" alt="License"></a>
+  <a href="https://github.com/mavrii-dev/AURA/stargazers"><img src="https://img.shields.io/github/stars/mavrii-dev/AURA?style=for-the-badge&logo=github&color=gold" alt="Stars"></a>
+  <a href="https://github.com/mavrii-dev/AURA/network/members"><img src="https://img.shields.io/github/forks/mavrii-dev/AURA?style=for-the-badge&logo=github&color=blue" alt="Forks"></a>
+  <a href="https://github.com/mavrii-dev/AURA/issues"><img src="https://img.shields.io/github/issues/mavrii-dev/AURA?style=for-the-badge&logo=github" alt="Issues"></a>
+  <a href="https://github.com/mavrii-dev/AURA/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mavrii-dev/AURA?style=for-the-badge&logo=opensourceinitiative" alt="License"></a>
 </p>
 
 <p align="center">
@@ -58,8 +58,8 @@ You don't use commands; just say what you want. The agent decides which tools to
 ## 🚀 Setup
 
 ```bash
-git clone https://github.com/aliii-codes/Jarvis-AI-v2.git
-cd Jarvis-AI-v2
+git clone https://github.com/mavrii-dev/AURA.git
+cd AURA
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -178,7 +178,7 @@ pytest --live -s  # also a 17-step everyday conversation against Groq (uses your
 
 ## 🐞 Bug Reports & Feature Requests
 
-Submit issues [here](https://github.com/aliii-codes/Jarvis-AI-v2/issues).
+Submit issues [here](https://github.com/mavrii-dev/AURA/issues).
 
 ## 📜 License
 
@@ -188,4 +188,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Groq** for fast inference.
 - **LangChain / LangGraph** for the agent framework.
-- **Open-source libraries**: `ddgs`, `PyQt5`, `beautifulsoup4`, `pypdf`, `AppOpener`, `python-dotenv`, `requests`.
+- **Open-source libraries**: `ddgs`, `PyQt5`, `beautifulsoup4`, `pypdf`, `python-dotenv`, `requests`.
